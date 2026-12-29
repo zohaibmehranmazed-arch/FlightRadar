@@ -1,0 +1,30 @@
+body{
+    background-color: #CBE1E4;
+    color: white;
+    font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+header{
+    text-align: center;
+    margin-top: 50px;
+}
+h1 {
+    color: #9DA8B3;
+}
+
+#map {
+    height: 90vh;
+    width: 100%;
+}
+
+.plane-icon {
+    color: #00ffcc;
+    font-size: 15px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 0 5px #00ffcc;
+    transform-origin: center;
+}
