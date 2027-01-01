@@ -14,7 +14,7 @@ const map = L.map('map', {
 
 
 // ==========================================
-// 2. DARK MAP
+// 2. DARK MAP3
 // ==========================================
 
 L.tileLayer(
@@ -29,7 +29,7 @@ L.tileLayer(
 // 3. API URL
 // ==========================================
 
-const url = 'http://127.0.0.1:8000/flights';
+const url = 'https://flightradar-6qwd.onrender.com/flights';
 
 
 // ==========================================
@@ -56,8 +56,8 @@ async function getAircraftInfo(icao24) {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:8000/aircraft/${id}`
-        );
+    `https://flightradar-6qwd.onrender.com/aircraft/${id}`
+);
 
         if (!response.ok) {
             console.error("Aircraft lookup HTTP error:", response.status);
