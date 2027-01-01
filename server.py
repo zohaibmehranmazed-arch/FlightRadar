@@ -148,8 +148,3 @@ print("Port:", PORT)
 
 server.serve_forever()
 
-print("YOUR CODE IS RUNNING 😎")
-print("Flight data: http://127.0.0.1:8000/flights")
-print("Aircraft lookup: http://127.0.0.1:8000/aircraft/4b0293")
-
-server.serve_forever()
