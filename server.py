@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 import json
 
 
+
 class RadarServer(BaseHTTPRequestHandler):
 
     def send_json(self, data, status=200):
@@ -135,10 +136,17 @@ class RadarServer(BaseHTTPRequestHandler):
 # START SERVER
 # ======================================
 
+PORT = int(os.environ.get("PORT", 8000))
+
 server = HTTPServer(
-    ("127.0.0.1", 8000),
+    ("0.0.0.0", PORT),
     RadarServer
 )
+
+print("MEHRAN FLIGHT RADAR SERVER ONLINE 😎")
+print("Port:", PORT)
+
+server.serve_forever()
 
 print("YOUR CODE IS RUNNING 😎")
 print("Flight data: http://127.0.0.1:8000/flights")
